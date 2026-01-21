@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(brainstorming)",
+      "Skill(brainstorming:*)",
+      "Skill(writing-plans)",
+      "Skill(writing-plans:*)",
+      "Bash(bun:*)",
+      "Bash(dir:*)"
+    ]
+  }
+}

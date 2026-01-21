@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的作品集</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">我的名字</a>
+            <button class="mobile-menu-btn" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-links">
+                <a href="#works" class="nav-link">作品</a>
+                <a href="#about" class="nav-link">关于</a>
+                <a href="#contact" class="nav-link">联系</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">你好，我是你的名字</h1>
+                    <p class="hero-subtitle">专注创意设计与开发</p>
+                    <a href="#works" class="btn btn-primary">查看作品</a>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-circle"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="works" id="works">
+            <div class="container">
+                <h2 class="section-title">我的作品</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="web">网页设计</button>
+                    <button class="filter-btn" data-filter="design">平面设计</button>
+                    <button class="filter-btn" data-filter="photo">摄影</button>
+                </div>
+                <div class="works-grid">
+                    <!-- 作品卡片将由 JS 动态生成 -->
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">关于我</h2>
+                <div class="about-content">
+                    <div class="about-image">
+                        <div class="about-circle"></div>
+                    </div>
+                    <div class="about-text">
+                        <p class="about-description">
+                            我是一名热爱创意的设计师和开发者，专注于创造简洁优雅的数字产品。
+                            拥有多年行业经验，擅长将用户需求转化为视觉美学与功能性的完美结合。
+                        </p>
+                        <h3 class="skills-title">技能</h3>
+                        <div class="skills">
+                            <span class="skill-tag">UI/UX 设计</span>
+                            <span class="skill-tag">前端开发</span>
+                            <span class="skill-tag">品牌设计</span>
+                            <span class="skill-tag">摄影</span>
+                            <span class="skill-tag">插画</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">联系我</h2>
+                <div class="contact-links">
+                    <a href="mailto:your@email.com" class="contact-link">
+                        <span class="contact-icon">✉</span>
+                        <span class="contact-text">your@email.com</span>
+                    </a>
+                    <a href="#" class="contact-link">
+                        <span class="contact-icon">📱</span>
+                        <span class="contact-text">+86 138 0000 0000</span>
+                    </a>
+                    <a href="#" class="contact-link">
+                        <span class="contact-icon">💼</span>
+                        <span class="contact-text">LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 你的名字. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
